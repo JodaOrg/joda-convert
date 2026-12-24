@@ -108,4 +108,4 @@ should be used when you want to help advance the project.
 
 Any donations to support the project are accepted via [OpenCollective](https://opencollective.com/joda).
 
-To report a security vulnerability, please email "security" at the domain name of this page.
+To report a security vulnerability, please email "security" at "joda.org".
