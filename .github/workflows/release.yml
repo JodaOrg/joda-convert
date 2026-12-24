@@ -4,9 +4,10 @@ on:
   push:
     tags:
       - 'release*'
+  workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: read  # all pushes authenticate with PERSONAL_GITHUB_TOKEN, not GITHUB_TOKEN
 
 jobs:
   build:
@@ -15,6 +16,8 @@ jobs:
     - name: Checkout
       uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
+        # a PAT is required because pushes authenticated with GITHUB_TOKEN do not trigger
+        # workflows, and the websiterelease tag pushed below must start the Website workflow
         token: ${{ secrets.PERSONAL_GITHUB_TOKEN }}
         ref: "main"
         fetch-tags: true
