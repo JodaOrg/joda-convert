@@ -7,6 +7,11 @@
 
   <body>
     <!-- types are add, fix, remove, update -->
+    <release version="3.0.2" date="SNAPSHOT" description="Version 3.0.2">
+      <action dev="jodastephen" type="update">
+        Update website and build. Remove Tidelift.
+      </action>
+    </release>
     <release version="3.0.1" date="2024-10-06" description="Version 3.0.1">
       <action dev="jodastephen" type="add">
         Fix OSGi meta-data.
